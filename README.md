@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 # ❄️ Frostgate RPG
 
 **Frostgate RPG** is a text-based role-playing game that demonstrates  
